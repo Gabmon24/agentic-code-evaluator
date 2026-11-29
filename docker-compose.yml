@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  agentic-evaluator-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agentic-code-evaluator
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=production
+      - HOST=0.0.0.0
+      - PORT=8000
+      - DEBUG=false
+      - MIN_ACCEPTABLE_SCORE=70.0
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    networks:
+      - sentinel-net
+
+networks:
+  sentinel-net:
+    driver: bridge
