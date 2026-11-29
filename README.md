@@ -165,7 +165,7 @@ curl -X POST "http://localhost:8000/api/v1/analyze" \
 ## 👨‍💻 Autor
 
 **Gabriel Montiel Chamorro**  
-*Ingeniero de Software Full-Stack & Licenciado en Informática (Tesis Meritoria 4.7/5.0 - Res. N.º 0072/2024)*  
+*Desarrollador de Software Full-Stack | Licenciado en Informática (Tesis Meritoria 4.7/5.0 - Res. N.º 0072/2024) | Tecnólogo en Análisis y Desarrollo de Software (SENA ADSO)*  
 📍 Montería, Córdoba, Colombia  
 - **GitHub:** [@Gabmon24](https://github.com/Gabmon24)  
 - **Email:** [Ximter2416@gmail.com](mailto:Ximter2416@gmail.com)  
